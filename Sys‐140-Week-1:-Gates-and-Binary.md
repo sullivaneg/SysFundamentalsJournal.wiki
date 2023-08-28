@@ -15,3 +15,5 @@ I came into this course with a basic understanding of how binary works, this was
 * AND gate: Remainder column of the input table, only happens when both inputs are 1's
 * XOR gate: Summation column of the input table, it's the OR gate minus the AND gate. 
 
+Class: 
+We attempted to sign into the cyber accounts on the computers in the lab. I had to release the email about my password from my quarantine or something. Then my computer didn't turn on so I'm not sure if my login works or not yet. 
