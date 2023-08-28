@@ -11,7 +11,7 @@ I came into this course with a basic understanding of how binary works, this was
 | 0 | 0 | 0 | 0 |
 | 0 | 1 | 0 | 1 |
 
-OR gate: either input 1 is 1 or input 2 is 1 or both
-AND gate: Remainder column of the input table, only happens when both inputs are 1's
-XOR gate: Summation column of the input table, it's the OR gate minus the AND gate. 
+* OR gate: either input 1 is 1 or input 2 is 1 or both
+* AND gate: Remainder column of the input table, only happens when both inputs are 1's
+* XOR gate: Summation column of the input table, it's the OR gate minus the AND gate. 
 
