@@ -6,8 +6,12 @@ In any of the number systems (decimal, binary, hexadecimal, etc) 0 is an importa
 * Then you keep adding to the right until you hit all the numbers, then increase the digit on the left by 1. ex) 1999 + 1 = 2000
 * When you reach the limit on both the left and the right, make them both 0 and add a 1 to the left. ex) 9999 + 1 =10000
 
-**Reading numbers:**
-![](https://imgur.com/a/8XBEWOK)
+**Reading numbers:** <br>
+ex) Decimal <br>
+62302 = (6x10^4) + (2x10^3) + (3x10^2) + (0x10^1) + (2x10^0)<br>
+<br>
+ex) Binary <br>
+100101 = (1x2^5) + (0x2^4) + (0x2^3) + (1x2^2) + (0x2^1) + (1x2^0)
 
 **Hexadecimal notation:**
 * A single hexadecimal digit can be made with 4 binary digits.
