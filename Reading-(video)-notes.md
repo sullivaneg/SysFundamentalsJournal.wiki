@@ -45,10 +45,10 @@ ex) 100100 as a 32 bit word <br>
 * Shortcut: convert 1's to 0's and 0's to 1's and then add 1 to the answer
 
 *Note: I had a hard time understanding WHY the numbers added up the same if you added a ton of 1's but I came to understand it like this* <br>
--4(base 10) = 1111 1100
-            = -128 +64+32+16+8+4+0+0
-            = -128+124
-            = -4
+-4(base 10) = 1111 1100 <br>
+            = -128 +64+32+16+8+4+0+0 <br>
+            = -128+124 <br>
+            = -4 <br>
 
 
 # Binary #'s and base systems as fast as possible:
