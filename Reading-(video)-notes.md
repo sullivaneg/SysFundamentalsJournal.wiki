@@ -18,16 +18,16 @@ ex) Binary <br>
 
 **Converting Hexadecimal to Binary:**
 * Note: I wanted to attempt to do this myself to better understand it so I used the same example from the article but wrote out the binary myself, then checked my work. 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Hexadecimal  | 3  | 9  | A  | 7  | F  | 8  |
+| Hexadecimal | 3  | 9  | A  | 7  | F  | 8  |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Binary  | 0011  | 1001  | 1010  | 0111  | 1111  | 1000  | 
 
 **Converting Binary to Hexadecimal**
 * Break binary # into bits, if the bit isn't 4 digits long, add 0's to the left until there's 4. 
 * Same thing as above, I used the same example but did it myself and checked my work. 
 001001101110011110110101 <br>
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Binary  | 0010  | 0110  | 1110  | 0111  | 1011  | 0101  |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Hexadecimal  | 2  | 6 | E  | 7  | B  | 5  | 
 
 
