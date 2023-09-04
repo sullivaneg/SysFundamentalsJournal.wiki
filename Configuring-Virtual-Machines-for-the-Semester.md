@@ -1,0 +1,5 @@
+# Configuring Virtual Machines for the Semester
+For this lab I created two new virtual machines in VMware work station. I created a Windows virtual machine and a linux virtual machine. I also opened a new windows virtual machine from my web browser using VDI virtual machine. To create the two new machines in VMware, I had to download ubuntu and a windows 10 download from the canvas assignment provided, and open them both in VMware. I then had to set up a username and password for the Linux virtual machine. 
+<br>
+<br>
+This lab was interesting for me. On a very basic level I had a somewhat difficult time just navigating where everything was. I have never used a windows desktop before so it took me a little bit of time to understand how to access certain tools, and move quickly between different processes. I also had difficulty with this lab because on the first day, my computer didn't have VMware downloaded so the only part of the lab I could do was the VDI virtual machine, from my web browser. I also downloaded the two files I would need to open in VMware for the next class so that I could just open them when I came in. 
