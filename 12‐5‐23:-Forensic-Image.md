@@ -3,6 +3,7 @@ A digital forensic image is a bit-for-bit copy of an entire device such as a har
 
 ## Question-2: What is "proprietary forensic image format" and what is "raw forensic image format"?
 A RAW image format is a bit-for-bit copy of the RAW data of whatever device you are trying to gather data from. Images have no metadata, all that data gets saved to a text file. Images in the RAW image format only have source data, nothing else. They also aren’t compressed at all so the images are the same size as the source. The RAW format is also compatible with almost every tool because of the fact it’s just the source data. </br>
+
 </br>
 Proprietary forensic image format is a format that is specific to a tool/software. Different digital forensic softwares might each have different proprietary formats. These formats often have metadata unlike RAW. Some proprietary formats include EnCase (E01) and SMART (S01). These formats are capable of compressing the images and encrypting information.
 	
