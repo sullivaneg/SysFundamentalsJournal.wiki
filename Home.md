@@ -29,7 +29,7 @@ From the syllabus: "This course will introduce students to operating system conc
 
 ## Week 3: Processors
 > [[CPU Lab Journal]]       
-> [[CPU Hardware Lab Journal]]
+> [[CPU Hardware Lab Journal]]    
 > [[Reading Journal - Memory]]
 
 ## Week 4: Processes
@@ -54,4 +54,18 @@ From the syllabus: "This course will introduce students to operating system conc
 
 ## Week 9: Networking
 > [[Networking #1 Lab Journal]]      
-> 
+> [[Networking #2 Lab Journal]]      
+
+## Week 10: Scripting
+> [[Scripting #1 Lab Journal]]   
+> [[Scripting #2 Lab Journal]]     
+
+# Week 11: Security
+
+# Week 12: Digital Forensics
+> [[Forensic Image Research]]      
+
+# Week 13: Scripting and Windows Security
+
+# Week 14: Client and Server Architecture
+> [[Client-Server Architecture Research]]
