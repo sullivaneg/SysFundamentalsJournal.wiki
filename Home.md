@@ -25,7 +25,7 @@ From the syllabus: "This course will introduce students to operating system conc
 
 ## Week 2: Data Types
 > [[Defining Processor Terms]]      
-> [[Reading Journal Entry - Processors]]     
+> [[Reading Journal Entry ‐ Processors]]     
 
 ## Week 3: Processors
 > [[CPU Lab Journal]]       
