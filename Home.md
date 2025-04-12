@@ -35,7 +35,7 @@ From the syllabus: "This course will introduce students to operating system conc
 ## Week 4: Processes
 > [[Process Monitor Lab Journal]]         
 > [[Volatility Lab Journal]]         
-> [[Reading Journal - Storage]]
+> [[Reading Journal ‐ Storage]]
 
 ## Week 5: Secondary Storage
 > [[Partitions Lab Journal]]        
