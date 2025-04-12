@@ -21,7 +21,7 @@ From the syllabus: "This course will introduce students to operating system conc
 > [[Data Types and Representation]]     
 > [[Computer Fundamentals]]      
 > [[Week 1 Reading: Number Systems]]     
-> [[Week 1 Reading: Number Systems (pt.2)]]
+> [[Week 1 Reading: Number Systems (pt. 2)]]
 
 ## Week 2: Data Types
 > [[Defining Processor Terms]]      
