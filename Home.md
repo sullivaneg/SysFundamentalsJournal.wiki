@@ -30,7 +30,7 @@ From the syllabus: "This course will introduce students to operating system conc
 ## Week 3: Processors
 > [[CPU Lab Journal]]       
 > [[CPU Hardware Lab Journal]]    
-> [[Reading Journal - Memory]]
+> [[Reading Journal ‐ Memory]]
 
 ## Week 4: Processes
 > [[Process Monitor Lab Journal]]         
