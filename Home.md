@@ -68,4 +68,4 @@ From the syllabus: "This course will introduce students to operating system conc
 # Week 13: Scripting and Windows Security
 
 # Week 14: Client and Server Architecture
-> [[Client-Server Architecture Research]]
+> [[Client‐Server Architecture Research]]
