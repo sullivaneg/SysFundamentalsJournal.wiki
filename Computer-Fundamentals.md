@@ -1,3 +1,7 @@
+# Introduction
+Class 2 Week 1 Notes
+
+***
 
 XOR gates can be reversed.
 a+b=y
